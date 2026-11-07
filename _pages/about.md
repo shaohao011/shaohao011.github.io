@@ -33,10 +33,9 @@ I'm now a 3rd-year PhD student at <a href='https://en.sjtu.edu.cn/'>Shanghai Jia
 
 Research Interest: World Models, Video Generation, LLM & VLM Reasoning, 3D Reconstruction, Medical AI.
 
-<span style="color: #e74c3c; font-style: italic;">NOTE: I'm currently working on a startup focusing on glasses-free 3D display technology. Welcome students with backgrounds in 3D reconstruction and interactive world models to apply for internships and collaborate! Please send your resume to hr@lynnreal.com</span>
-
 
 # 🔥 News
+- [2026-09] 🚀 Released lynnreal-omni, the first streaming-accelerated all-in-one reference video generation model based on MiniMax-H3.
 - [2026-07] 🎉 One paper accepted by NPJ Digital Medicine (<span style="color: #e74c3c;">IF=18.0</span>).
 - [2026-07] 🎉 One paper accepted by Medical Image Analysis (<span style="color: #e74c3c;">IF=14.0</span>).
 - [2026-07] 🎉 One paper accepted by ACM MM 2026.
@@ -170,7 +169,8 @@ benchmarks compared to state-of-the-art methods.</span>
 
 
 # 📖 Educations
-- *2024.09 - now*, PHD, Shanghai Jiao Tong University.
+- *2020.09 - 2024.06*, Bachelor, Wuhan University.
+- *2024.09 - now*, PhD, Shanghai Jiao Tong University.
 
 # 💼 Internships
 - *2025.12 - 2026.04*, Shanda AI Tokyo Research Institute, Tokyo, Japan
