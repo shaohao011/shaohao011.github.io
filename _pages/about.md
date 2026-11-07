@@ -29,7 +29,7 @@ redirect_from:
 </div>
 
 <span class='anchor' id='about-me'></span>
-I'm now a 2nd-year PhD student at <a href='https://en.sjtu.edu.cn/'>Shanghai Jiao Tong University</a>, <a href='https://www.sii.edu.cn/'>Shanghai Innovation Institute</a>, advised by Prof. <a href='https://scholar.google.com/citations?user=c66GnOEAAAAJ&hl=en'>Xiaosong Wang</a> and Prof. <a href='https://weijiemax.github.io/'>Weijie Ma</a>.
+I'm now a 3rd-year PhD student at <a href='https://en.sjtu.edu.cn/'>Shanghai Jiao Tong University</a>, <a href='https://www.sii.edu.cn/'>Shanghai Innovation Institute</a>, advised by Prof. <a href='https://scholar.google.com/citations?user=c66GnOEAAAAJ&hl=en'>Xiaosong Wang</a> and Prof. <a href='https://weijiemax.github.io/'>Weijie Ma</a>.
 
 Research Interest: World Models, Video Generation, LLM & VLM Reasoning, 3D Reconstruction, Medical AI.
 
