@@ -17,11 +17,6 @@ redirect_from: [/about/, /about.html]
 <p>I’m a PhD student at <a href="https://en.sjtu.edu.cn/">Shanghai Jiao Tong University</a> and <a href="https://www.sii.edu.cn/">Shanghai Innovation Institute</a>, advised by Prof. <a href="https://scholar.google.com/citations?user=c66GnOEAAAAJ">Xiaosong Wang</a> and Prof. <a href="https://weijiemax.github.io/">Weijie Ma</a>.</p>
 <p>My research spans video generation, interactive world models, and LLM/VLM reasoning.</p>
 <p><a href="mailto:ruishaohao@sjtu.edu.cn">ruishaohao@sjtu.edu.cn</a> / <a href="https://scholar.google.com/citations?user=75EJxB4AAAAJ">Google Scholar</a> / <a href="https://github.com/shaohao011">GitHub</a></p>
-<p><small>
-  <a href="https://github.com/shaohao011?tab=repositories" title="Total stars across public repositories owned by shaohao011">GitHub stars</a> <strong id="github-stars">112</strong>
-  &nbsp;·&nbsp;
-  <a href="https://huggingface.co/shaohao011" title="All-time downloads across public models and datasets under shaohao011">Hugging Face downloads</a> <strong id="hf-downloads">57,438</strong>
-</small></p>
 <p><img src="https://komarev.com/ghpvc/?username=shaohao011-academic-homepage&amp;label=Homepage+views&amp;color=176abe" alt="Homepage views" height="20" referrerpolicy="no-referrer" style="width:auto;float:none;margin:0;vertical-align:middle"></p>
 </div></header>
 <main>
@@ -257,15 +252,15 @@ Research Intern, Shanghai AI Laboratory · Sep 2023 – Nov 2025</p></section>
     return values.reduce((sum, value) => sum + value, 0)
   }
 
-  function hfEntries(type, author) {
+  function hfModels(author) {
     const query = new URLSearchParams({author, 'expand[]': 'downloadsAllTime'})
-    return entries(hub + type + '?' + query)
+    return entries(hub + 'models?' + query)
   }
 
   const authorModels = new Map()
   function models(author) {
     if (!authorModels.has(author)) {
-      authorModels.set(author, hfEntries('models', author).then(items =>
+      authorModels.set(author, hfModels(author).then(items =>
         new Map(items.map(item => [item.id, item.downloadsAllTime]))
       ))
     }
@@ -280,13 +275,6 @@ Research Intern, Shanghai AI Laboratory · Sep 2023 – Nov 2025</p></section>
     })
   }
 
-  show(document.getElementById('github-stars'),
-    entries('https://api.github.com/users/shaohao011/repos?type=owner&per_page=100')
-      .then(repos => total(repos.map(repo => repo.stargazers_count))))
-  show(document.getElementById('hf-downloads'),
-    Promise.all([models('shaohao011'), hfEntries('datasets', 'shaohao011')])
-      .then(([publishedModels, datasets]) =>
-        total([...publishedModels.values(), ...datasets.map(item => item.downloadsAllTime)])))
   document.querySelectorAll('.hf-download-stat').forEach(stat => {
     const stats = stat.dataset.modelIds.split(' ').map(async id => {
       const owner = id.split('/')[0]
