@@ -1,0 +1,135 @@
+---
+layout: null
+permalink: /
+redirect_from: [/about/, /about.html]
+---
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shaohao Rui | Research</title>
+<meta name="description" content="Shaohao Rui at Shanghai Jiao Tong University and Shanghai Innovation Institute. Video generation, interactive world models and medical AI.">
+<link rel="canonical" href="https://shaohao011.github.io/">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;display=swap">
+<link rel="stylesheet" href="assets/home.css"></head>
+<body id="about">
+<nav><a href="#about">About</a><a href="#news">News</a><a href="#papers">Papers</a><a href="#honors">Honors</a><a href="#experience">Experience</a><a href="#service">Service</a></nav>
+<header><img src="images/profile.jpg" alt="Shaohao Rui"><div>
+<h1>Shaohao Rui</h1>
+<p>I’m a PhD student at <a href="https://en.sjtu.edu.cn/">Shanghai Jiao Tong University</a> and <a href="https://www.sii.edu.cn/">Shanghai Innovation Institute</a>, advised by Prof. <a href="https://scholar.google.com/citations?user=c66GnOEAAAAJ">Xiaosong Wang</a> and Prof. <a href="https://weijiemax.github.io/">Weijie Ma</a>.</p>
+<p>At <a href="https://github.com/LynnReal-AI">LynnReal</a>, I work on video generation and interactive world models. My research also spans multimodal reasoning, 3D reconstruction and medical AI.</p>
+<p><a href="mailto:ruishaohao@sjtu.edu.cn">ruishaohao@sjtu.edu.cn</a> / <a href="https://scholar.google.com/citations?user=75EJxB4AAAAJ">Google Scholar</a> / <a href="https://github.com/shaohao011">GitHub</a></p>
+</div></header>
+<main>
+<section class="news" id="news"><h2>News</h2>
+<div><time>Dec 2026</time><span>We released <a href="#two">LynnReal-Omni 2.0</a> for 1080p film production and world interaction.</span></div>
+<div><time>Nov 2026</time><span>We introduced <a href="#hand">LynnReal-Hand</a> and <a href="#vid">HandiVid</a> for hand-driven video generation.</span></div>
+<div><time>Nov 2026</time><span>Our <a href="#survey">survey on diffusion acceleration</a> is available on arXiv.</span></div>
+<div><time>Sep 2026</time><span>We released <a href="#one">LynnReal-Omni 1.0</a> for multimodal video generation.</span></div>
+<details><summary>Earlier news</summary><div><time>2026-07</time><span>One paper accepted by NPJ Digital Medicine (IF=18.0).</span></div><div><time>2026-07</time><span>One paper accepted by Medical Image Analysis (IF=14.0).</span></div><div><time>2026-07</time><span>One paper accepted by ACM MM 2026.</span></div><div><time>2026-06</time><span>One paper accepted by ECCV 2026.</span></div><div><time>2026-06</time><span>Open-sourced BiWM, the first bidirectional autoregressive training framework in the field.</span></div><div><time>2026-05</time><span>Two papers accepted by ICML 2026.</span></div><div><time>2026-02</time><span>One paper accepted by CVPR 2026.</span></div><div><time>2026-01</time><span>One paper accepted by ICASSP 2026 as Oral.</span></div><div><time>2025-12</time><span>One paper accepted by TMI (IF=12.4).</span></div><div><time>2025-12</time><span>Started internship at Shanda AI Tokyo Research Institute.</span></div><div><time>2025-02</time><span>Two papers accepted by MICCAI 2025.</span></div><div><time>2025-02</time><span>One paper accepted by CVPR 2025 as Highlight.</span></div><div><time>2024-09</time><span>Started joint Ph.D. program at Shanghai Innovation Institute.</span></div><div><time>2023-09</time><span>Started internship at Shanghai AI Laboratory.</span></div></details></section>
+<section id="papers"><h2>Selected Papers</h2>
+<small>* Equal contribution</small> · <button id="motion">Pause previews</button>
+<div class="filters"><button aria-pressed="true">All 12</button><button aria-pressed="false">Video & World Models · 6</button><button aria-pressed="false">Diffusion Acceleration · 1</button><button aria-pressed="false">Medical AI · 5</button></div><div class="group"><h3>Video & World Models</h3>
+<article id="two"><figure><video muted playsinline autoplay loop preload="metadata" src="assets/previews/two.mp4" aria-label="LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction"></video><button aria-label="Pause preview">Ⅱ</button></figure>
+<div><h4><a href="https://arxiv.org/abs/2612.11071">LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction</a></h4>Xiaofeng Mao, Peijia Lin, <strong>Shaohao Rui</strong>, Yibo Zhang, Ruiyu Yan, Weijie Ma<em>arXiv 2026</em><a href="https://arxiv.org/abs/2612.11071">Paper</a> / <a href="https://github.com/LynnReal-AI/LynnReal/tree/main/lynnreal-omni">Code</a> / <button class="cite">BibTeX</button><template>@article{mao2026two,
+  title={LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction},
+  author={Mao, Xiaofeng and Lin, Peijia and Rui, Shaohao and Zhang, Yibo and Yan, Ruiyu and Ma, Weijie},
+  journal={arXiv preprint arXiv:2612.11071},
+  year={2026}
+}</template></div></article>
+<article id="hand"><figure><video muted playsinline autoplay loop preload="metadata" src="assets/previews/hand.mp4" aria-label="LynnReal-Hand: Unlocking World Interaction with Hand Control"></video><button aria-label="Pause preview">Ⅱ</button></figure>
+<div><h4><a href="https://arxiv.org/abs/2611.21479">LynnReal-Hand: Unlocking World Interaction with Hand Control</a></h4><strong>Shaohao Rui</strong>, Chaoyang Zhang, Xiaofeng Mao, Weijie Ma<em>arXiv 2026</em><a href="https://arxiv.org/abs/2611.21479">Paper</a> / <a href="https://github.com/LynnReal-AI/LynnReal/tree/main/lynnreal-hand">Code</a> / <button class="cite">BibTeX</button><template>@article{rui2026hand,
+  title={LynnReal-Hand: Unlocking World Interaction with Hand Control},
+  author={Rui, Shaohao and Zhang, Chaoyang and Mao, Xiaofeng and Ma, Weijie},
+  journal={arXiv preprint arXiv:2611.21479},
+  year={2026}
+}</template></div></article>
+<article id="vid"><figure><video muted playsinline autoplay loop preload="metadata" src="assets/previews/vid.mp4" aria-label="HandiVid: A High-Quality Dataset for Hand-Driven Interactive Video Generation"></video><button aria-label="Pause preview">Ⅱ</button><small>HandiVid · Fig. 1</small></figure>
+<div><h4><a href="https://arxiv.org/abs/2611.29693">HandiVid: A High-Quality Dataset for Hand-Driven Interactive Video Generation</a></h4>Chaoyang Zhang, <strong>Shaohao Rui</strong>, Xiaofeng Mao, Yuanxun Xu, Haoyuan Xia, Xiaohong Liu, Qinghe Du, Weijie Ma<em>arXiv 2026</em><a href="https://arxiv.org/abs/2611.29693">Paper</a> / <a href="https://huggingface.co/datasets/shaohao011/handivid">Dataset</a> / <button class="cite">BibTeX</button><template>@article{zhang2026vid,
+  title={HandiVid: A High-Quality Dataset for Hand-Driven Interactive Video Generation},
+  author={Zhang, Chaoyang and Rui, Shaohao and Mao, Xiaofeng and Xu, Yuanxun and Xia, Haoyuan and Liu, Xiaohong and Du, Qinghe and Ma, Weijie},
+  journal={arXiv preprint arXiv:2611.29693},
+  year={2026}
+}</template></div></article>
+<article id="one"><figure><video muted playsinline autoplay loop preload="metadata" src="assets/previews/one.mp4" aria-label="LynnReal-Omni 1.0: Native multi-modal Video Generation for Agentic Visual Workflows"></video><button aria-label="Pause preview">Ⅱ</button></figure>
+<div><h4><a href="https://arxiv.org/abs/2609.15863">LynnReal-Omni 1.0: Native multi-modal Video Generation for Agentic Visual Workflows</a></h4>Xiaofeng Mao, Peijia Lin, <strong>Shaohao Rui</strong>, Yibo Zhang, Haibin Wan, Weijie Ma<em>arXiv 2026</em><a href="https://arxiv.org/abs/2609.15863">Paper</a> / <a href="https://github.com/LynnReal-AI/LynnReal-Omni">Code</a> / <button class="cite">BibTeX</button><template>@article{mao2026one,
+  title={LynnReal-Omni: Native multi-modal Video Generation for Agentic Visual Workflows},
+  author={Mao, Xiaofeng and Lin, Peijia and Rui, Shaohao and Zhang, Yibo and Wan, Haibin and Ma, Weijie},
+  journal={arXiv preprint arXiv:2609.15863},
+  year={2026}
+}</template></div></article>
+<article id="bi"><figure><video muted playsinline autoplay loop preload="metadata" src="assets/previews/bi.mp4" aria-label="BiWM: Advancing Open-Source Interactive Video World Models with Bidirectional Autoregression"></video><button aria-label="Pause preview">Ⅱ</button></figure>
+<div><h4><a href="https://arxiv.org/abs/2606.10135">BiWM: Advancing Open-Source Interactive Video World Models with Bidirectional Autoregression</a></h4><strong>Shaohao Rui</strong>*, Xiaofeng Mao*, Zhanyu Zhang, Peijia Lin, Yansong Zhu, Yibo Zhang, Haibin Wan, Weijie Ma<em>Technical Report 2026</em><a href="https://arxiv.org/abs/2606.10135">Paper</a> / <a href="https://github.com/LynnReal-AI/BiWM">Code</a> / <a href="https://huggingface.co/datasets/shaohao011/BiWM">Dataset</a> / <button class="cite">BibTeX</button><template>@article{rui2026biwm,
+  title={BiWM: Advancing Open-Source Interactive Video World Models with Bidirectional Autoregression},
+  author={Rui, Shaohao and Mao, Xiaofeng and Zhang, Zhanyu and Lin, Peijia and Zhu, Yansong and Zhang, Yibo and Wan, Haibin and Ma, Weijie},
+  journal={arXiv preprint arXiv:2606.10135},
+  year={2026}
+}</template></div></article>
+<article id="pf"><figure><video muted playsinline autoplay loop preload="metadata" src="assets/previews/pf.mp4" aria-label="PackForcing: Short Video Training Suffices for Long Video Sampling and Long Context Inference"></video><button aria-label="Pause preview">Ⅱ</button></figure>
+<div><h4><a href="https://arxiv.org/abs/2603.25730">PackForcing: Short Video Training Suffices for Long Video Sampling and Long Context Inference</a></h4>Xiaofeng Mao*, <strong>Shaohao Rui</strong>*, Kaining Ying, Bo Zheng, Chuanhao Li, Mingmin Chi, Kaipeng Zhang<em>ECCV 2026</em><a href="https://arxiv.org/abs/2603.25730">Paper</a> / <a href="https://github.com/ShandaAI/PackForcing">Code</a> / <button class="cite">BibTeX</button><template>@article{mao2026packforcing,
+  title={Packforcing: Short video training suffices for long video sampling and long context inference},
+  author={Mao, Xiaofeng and Rui, Shaohao and Ying, Kaining and Zheng, Bo and Li, Chuanhao and Chi, Mingmin and Zhang, Kaipeng},
+  journal={arXiv preprint arXiv:2603.25730},
+  year={2026}
+}</template></div></article></div>
+<div class="group"><h3>Diffusion Acceleration</h3>
+<article id="survey"><figure><img loading="lazy" src="assets/previews/survey.png" alt="Understanding Diffusion Acceleration: Methods, Trade-Offs, and Open Questions"></figure>
+<div><h4><a href="https://arxiv.org/abs/2611.34056">Understanding Diffusion Acceleration: Methods, Trade-Offs, and Open Questions</a></h4>Xiaofeng Mao, Fu-yun Wang, Le Zhuo, Zhengkai Jiang, <strong>Shaohao Rui</strong>, Weijie Ma<em>arXiv 2026</em><a href="https://arxiv.org/abs/2611.34056">Paper</a> / <button class="cite">BibTeX</button><template>@article{mao2026survey,
+  title={Understanding Diffusion Acceleration: Methods, Trade-Offs, and Open Questions},
+  author={Mao, Xiaofeng and Wang, Fu-yun and Zhuo, Le and Jiang, Zhengkai and Rui, Shaohao and Ma, Weijie},
+  journal={arXiv preprint arXiv:2611.34056},
+  year={2026}
+}</template></div></article></div>
+<div class="group"><h3>Medical AI</h3>
+<article id="med"><figure><img loading="lazy" src="images/medcco_overview.png" alt="MedCCO: Improving Medical Reasoning with Curriculum-Aware Reinforcement Learning"></figure>
+<div><h4><a href="https://arxiv.org/abs/2505.19213">MedCCO: Improving Medical Reasoning with Curriculum-Aware Reinforcement Learning</a></h4><strong>Shaohao Rui</strong>, Kaitao Chen, Weijie Ma, Xiaosong Wang<em>ACM MM 2026</em><a href="https://arxiv.org/abs/2505.19213">Paper</a> / <a href="https://github.com/shaohao011/MedCCO">Code</a> / <button class="cite">BibTeX</button><template>@article{rui2025improving,
+  title={Improving medical reasoning with curriculum-aware reinforcement learning},
+  author={Rui, Shaohao and Chen, Kaitao and Ma, Weijie and Wang, Xiaosong},
+  journal={arXiv preprint arXiv:2505.19213},
+  year={2025}
+}</template></div></article>
+<article id="ada"><figure><img loading="lazy" src="images/adathinkmed.png" alt="AdaThink-Med: Medical Adaptive Thinking with Uncertainty-Guided Length Calibration"></figure>
+<div><h4><a href="https://arxiv.org/abs/2509.24560">AdaThink-Med: Medical Adaptive Thinking with Uncertainty-Guided Length Calibration</a></h4><strong>Shaohao Rui</strong>, Kaitao Chen, Weijie Ma, Xiaosong Wang<em>ICML 2026</em><a href="https://arxiv.org/abs/2509.24560">Paper</a> / <a href="https://github.com/shaohao011/AdaThinkMed">Code</a> / <button class="cite">BibTeX</button><template>@article{rui2025adathink,
+  title={AdaThink-Med: Medical Adaptive Thinking with Uncertainty-Guided Length Calibration},
+  author={Rui, Shaohao and Chen, Kaitao and Ma, Weijie and Wang, Xiaosong},
+  journal={arXiv preprint arXiv:2509.24560},
+  year={2025}
+}</template></div></article>
+<article id="inv"><figure><img loading="lazy" src="images/invcoss.png" alt="InvCoSS: Inversion-driven Continual Self-supervised Learning in Medical Multi-modal Image Pre-training"></figure>
+<div><h4><a href="https://arxiv.org/abs/2512.19213">InvCoSS: Inversion-driven Continual Self-supervised Learning in Medical Multi-modal Image Pre-training</a></h4>Zihao Luo*, <strong>Shaohao Rui</strong>*, Zhenyu Tang, Guotai Wang, Xiaosong Wang<em>CVPR 2026</em><a href="https://arxiv.org/abs/2512.19213">Paper</a> / <a href="https://github.com/Zihaoluoh/InvCoSS">Code</a> / <button class="cite">BibTeX</button><template>@inproceedings{luo2026invcoss,
+  title={InvCoSS: Inversion-driven Continual Self-supervised Learning in Medical Multi-modal Image Pre-training},
+  author={Luo, Zihao and Rui, Shaohao and Tang, Zhenyu and Wang, Guotai and Wang, Xiaosong},
+  booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition},
+  pages={42626--42636},
+  year={2026}
+}</template></div></article>
+<article id="card"><figure><img loading="lazy" src="images/cardio_cot.png" alt="CardioCoT: Hierarchical Reasoning for Multimodal Survival Analysis"></figure>
+<div><h4><a href="https://ieeexplore.ieee.org/abstract/document/11461484">CardioCoT: Hierarchical Reasoning for Multimodal Survival Analysis</a></h4><strong>Shaohao Rui</strong>, Haoyang Su, Jinyi Xiang, Lian-Ming Wu, and Xiaosong Wang<em>ICASSP 2026 Oral</em><a href="https://ieeexplore.ieee.org/abstract/document/11461484">Paper</a> / <a href="https://github.com/shaohao011/CardioCoT.git">Code</a> / <button class="cite">BibTeX</button><template>@inproceedings{rui2026cardiocot,
+  title={Cardiocot: Multimodal Prediction of Mace Recurrence Risk with Hierarchical Chain-of-Thought Reasoning},
+  author={Rui, Shaohao and Su, Haoyang and Xiang, Jinyi and Wu, Lian-Ming and Wang, Xiaosong},
+  booktitle={ICASSP 2026-2026 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+  pages={11812--11816},
+  year={2026},
+  organization={IEEE}
+}</template></div></article>
+<article id="brain"><figure><img loading="lazy" src="images/cvpr2025.png" alt="BrainMVP: Multi-modal Vision Pre-training for Medical Image Analysis"></figure>
+<div><h4><a href="https://openaccess.thecvf.com/content/CVPR2025/papers/Rui_Multi-modal_Vision_Pre-training_for_Medical_Image_Analysis_CVPR_2025_paper.pdf">BrainMVP: Multi-modal Vision Pre-training for Medical Image Analysis</a></h4><strong>Shaohao Rui</strong>, Lingzhi Chen, Zhenyu Tang, Lilong Wang, Mianxin Liu, Shaoting Zhang, Xiaosong Wang<em>CVPR 2025 Highlight</em><a href="https://openaccess.thecvf.com/content/CVPR2025/papers/Rui_Multi-modal_Vision_Pre-training_for_Medical_Image_Analysis_CVPR_2025_paper.pdf">Paper</a> / <a href="https://github.com/shaohao011/BrainMVP">Code</a> / <button class="cite">BibTeX</button><template>@inproceedings{rui2025multi,
+  title={Multi-modal vision pre-training for medical image analysis},
+  author={Rui, Shaohao and Chen, Lingzhi and Tang, Zhenyu and Wang, Lilong and Liu, Mianxin and Zhang, Shaoting and Wang, Xiaosong},
+  booktitle={Proceedings of the Computer Vision and Pattern Recognition Conference},
+  pages={5164--5174},
+  year={2025}
+}</template></div></article></div>
+</section>
+<section id="honors"><h2>Honors and Awards</h2>
+<time>Jun 2024</time>Outstanding Graduate<br>
+<time>Nov 2023</time>National Scholarship<br>
+<time>Sep 2023</time>Outstanding Student Award</section>
+<section id="experience"><h2>Education and Experience</h2>
+<p>PhD, Shanghai Jiao Tong University · Sep 2024 – present<br>
+Bachelor’s degree, Wuhan University · Sep 2020 – Jun 2024</p>
+<p>Research Intern, Shanda AI Tokyo Research Institute · Dec 2025 – Apr 2026<br>
+Research Intern, Shanghai AI Laboratory · Sep 2023 – Nov 2025</p></section>
+<section id="service"><h2>Academic Service</h2>
+<p><strong>Conference Reviewer</strong> · CVPR, ICML, ICLR, NeurIPS, ICCV, ACM MM</p>
+<p><strong>Journal Reviewer</strong> · TPAMI</p></section></main>
+<dialog><strong>BibTeX</strong><pre></pre><button id="copy">Copy</button> / <button id="close">Close</button></dialog>
+<script src="assets/home.js"></script></body></html>
