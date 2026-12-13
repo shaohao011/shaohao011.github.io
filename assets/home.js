@@ -6,6 +6,27 @@ function filter(index) {
 }
 filters.forEach((b,i)=>b.onclick=()=>filter(i))
 all('.news a').forEach(a=>a.onclick=()=>filter(0))
+const morePapers = document.querySelector('#other-papers')
+if (morePapers) {
+  const summary = morePapers.querySelector('summary')
+  const count = morePapers.querySelectorAll('article').length
+  morePapers.addEventListener('toggle', () => {
+    summary.textContent = morePapers.open ? 'Hide ' + count + ' papers' : 'Show ' + count + ' more papers'
+  })
+
+  function revealLinkedPaper() {
+    const paper = document.getElementById(location.hash.slice(1))
+    if (!paper || !morePapers.contains(paper)) return
+
+    const wasHidden = morePapers.closest('.group').hidden || !morePapers.open
+    if (morePapers.closest('.group').hidden) filter(0)
+    morePapers.open = true
+    if (wasHidden) requestAnimationFrame(() => paper.scrollIntoView())
+  }
+
+  addEventListener('hashchange', revealLinkedPaper)
+  revealLinkedPaper()
+}
 const prefersReducedMotion = matchMedia('(prefers-reduced-motion: reduce)')
 
 function syncPreview(video) {
