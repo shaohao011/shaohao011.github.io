@@ -21,6 +21,12 @@ summary{font-size:14px}
 .filters button{padding:4px 0;font-size:14px}
 button[aria-pressed=true]{color:#222;font-weight:700}
 article{display:grid;grid-template-columns:28% 1fr;gap:24px;align-items:center;padding:15px 0;font-size:15px;line-height:1.45}
+article p.paper-summary{
+  margin:6px 0 0;
+  color:#48515a;
+  font-size:.93em;
+  line-height:1.48;
+}
 figure{margin:0;position:relative}
 figure img,video{width:100%;display:block;max-height:164px;object-fit:contain}
 video{aspect-ratio:16/9}
