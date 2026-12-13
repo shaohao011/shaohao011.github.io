@@ -88,13 +88,13 @@ redirect_from: [/about/, /about.html]
   year={2026}
 }{% endraw %}</template></div></div></div></article>
 <article id="brain"><figure><img loading="lazy" src="images/cvpr2025.png" alt="BrainMVP: Multi-modal Vision Pre-training for Medical Image Analysis"></figure>
-<div><h4><a href="https://openaccess.thecvf.com/content/CVPR2025/papers/Rui_Multi-modal_Vision_Pre-training_for_Medical_Image_Analysis_CVPR_2025_paper.pdf">BrainMVP: Multi-modal Vision Pre-training for Medical Image Analysis</a></h4><strong>Shaohao Rui</strong><sup title="* Equal Contribution">*</sup>, Lingzhi Chen<sup title="* Equal Contribution">*</sup>, Zhenyu Tang, Lilong Wang, Mianxin Liu, Shaoting Zhang, Xiaosong Wang<em>CVPR 2025 Highlight</em><div class="paper-links"><div><a href="https://openaccess.thecvf.com/content/CVPR2025/papers/Rui_Multi-modal_Vision_Pre-training_for_Medical_Image_Analysis_CVPR_2025_paper.pdf">Paper</a> / <a href="https://github.com/openmedlab/BrainMVP">Code</a> / <button class="cite">BibTeX</button><template>@inproceedings{rui2025multi,
+<div><h4><a href="https://openaccess.thecvf.com/content/CVPR2025/papers/Rui_Multi-modal_Vision_Pre-training_for_Medical_Image_Analysis_CVPR_2025_paper.pdf">BrainMVP: Multi-modal Vision Pre-training for Medical Image Analysis</a></h4><strong>Shaohao Rui</strong><sup title="* Equal Contribution">*</sup>, Lingzhi Chen<sup title="* Equal Contribution">*</sup>, Zhenyu Tang, Lilong Wang, Mianxin Liu, Shaoting Zhang, Xiaosong Wang<em>CVPR 2025 Highlight</em><div class="paper-links"><div><a href="https://openaccess.thecvf.com/content/CVPR2025/papers/Rui_Multi-modal_Vision_Pre-training_for_Medical_Image_Analysis_CVPR_2025_paper.pdf">Paper</a> / <a href="https://github.com/openmedlab/BrainMVP">Code</a> / <a href="https://huggingface.co/datasets/shaohao011/BrainMVP-16k">16k Dataset</a> / <a href="https://huggingface.co/datasets/shaohao011/BrainMVP-ds">DS Dataset</a> / <button class="cite">BibTeX</button><template>@inproceedings{rui2025multi,
   title={Multi-modal vision pre-training for medical image analysis},
   author={Rui, Shaohao and Chen, Lingzhi and Tang, Zhenyu and Wang, Lilong and Liu, Mianxin and Zhang, Shaoting and Wang, Xiaosong},
   booktitle={Proceedings of the Computer Vision and Pattern Recognition Conference},
   pages={5164--5174},
   year={2025}
-}</template></div><div class="paper-metrics"><a href="https://github.com/openmedlab/BrainMVP" aria-label="Open project code"><img loading="lazy" src="https://img.shields.io/github/stars/openmedlab/BrainMVP?style=social" alt="openmedlab/BrainMVP GitHub stars" height="20"></a></div></div></div></article>
+}</template></div><div class="paper-metrics"><a href="https://github.com/openmedlab/BrainMVP" aria-label="Open project code"><img loading="lazy" src="https://img.shields.io/github/stars/openmedlab/BrainMVP?style=social" alt="openmedlab/BrainMVP GitHub stars" height="20"></a><span class="hf-download-stat" title="Combined all-time downloads for BrainMVP-16k and BrainMVP-ds" data-dataset-ids="shaohao011/BrainMVP-16k shaohao011/BrainMVP-ds"><span class="hf-download-count">53,952</span> HF dataset downloads</span></div></div></div></article>
 </div>
 <div class="group"><h3>LLM/VLM</h3>
 <article id="med"><figure><img loading="lazy" src="images/medcco_overview.png" alt="Med-OR curriculum reinforcement learning framework"></figure>
@@ -284,15 +284,17 @@ Research Intern, Shanghai AI Laboratory · Sep 2023 – Nov 2025</p></section>
     })
     show(stat.querySelector('.hf-download-count'), Promise.all(stats).then(total))
   })
-  document.querySelectorAll('[data-dataset-id]').forEach(stat => {
-    const datasetPath = stat.dataset.datasetId.split('/').map(encodeURIComponent).join('/')
+  async function datasetDownloads(id) {
+    const datasetPath = id.split('/').map(encodeURIComponent).join('/')
     const url = hub + 'datasets/' + datasetPath + '?expand%5B%5D=downloadsAllTime'
-    const count = fetch(url, { signal: AbortSignal.timeout(8000) }).then(async response => {
-      if (!response.ok) throw new Error('Statistics unavailable')
-      const dataset = await response.json()
-      return total([dataset.downloadsAllTime])
-    })
-    show(stat.querySelector('.hf-download-count'), count)
+    const response = await fetch(url, { signal: AbortSignal.timeout(8000) })
+    if (!response.ok) throw new Error('Statistics unavailable')
+    return (await response.json()).downloadsAllTime
+  }
+
+  document.querySelectorAll('[data-dataset-id], [data-dataset-ids]').forEach(stat => {
+    const ids = (stat.dataset.datasetIds ?? stat.dataset.datasetId).split(' ')
+    show(stat.querySelector('.hf-download-count'), Promise.all(ids.map(datasetDownloads)).then(total))
   })
 })()
 </script>
