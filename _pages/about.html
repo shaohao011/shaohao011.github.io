@@ -43,12 +43,12 @@ redirect_from: [/about/, /about.html]
   year={2026}
 }{% endraw %}</template></div><div class="paper-metrics"><a href="https://github.com/LynnReal-AI/LynnReal/stargazers" aria-label="LynnReal-AI/LynnReal GitHub stars"><img loading="lazy" src="https://img.shields.io/github/stars/LynnReal-AI/LynnReal?style=social" alt="LynnReal-AI/LynnReal GitHub stars" height="20"></a><a class="hf-download-stat" href="https://huggingface.co/shaohao011/LynnReal-Hand-Base-1.0" title="All-time downloads for 3 Hugging Face model repositories: LynnReal-Hand-Base-1.0, LynnReal-Hand-Fast-preview, LynnReal-ultra-fast-vae-1.0" data-model-ids="shaohao011/LynnReal-Hand-Base-1.0 shaohao011/LynnReal-Hand-Fast-preview shaohao011/LynnReal-ultra-fast-vae-1.0"><span class="hf-download-count">1,844</span> HF downloads</a></div></div></div></article>
 <article id="vid"><figure><div class="preview-media"><video muted playsinline autoplay loop preload="metadata" src="assets/previews/vid.mp4?v=extended" aria-label="HandiVid: A High-Quality Dataset for Hand-Driven Interactive Video Generation"></video><button class="preview-toggle" aria-label="Pause preview">Ⅱ</button></div><small>HandiVid · Fig. 1</small></figure>
-<div><h4><a href="https://arxiv.org/abs/2611.29693">HandiVid: A High-Quality Dataset for Hand-Driven Interactive Video Generation</a></h4>Chaoyang Zhang, <strong>Shaohao Rui</strong><sup title="* Core Contributor | † Project Leader">*†</sup>, Xiaofeng Mao, Yuanxun Xu, Haoyuan Xia, Xiaohong Liu, Qinghe Du, Weijie Ma<em>arXiv · <time datetime="2026-11-22" title="First submitted to arXiv" style="display:inline;width:auto;color:inherit;font-size:inherit">22 Nov 2026</time></em><div><small><strong>Core Contributor | Project Leader</strong></small></div><a href="https://arxiv.org/abs/2611.29693">Paper</a> / <a href="https://huggingface.co/datasets/shaohao011/handivid">Dataset</a> / <button class="cite">BibTeX</button><template>{% raw %}@article{zhang2026vid,
+<div><h4><a href="https://arxiv.org/abs/2611.29693">HandiVid: A High-Quality Dataset for Hand-Driven Interactive Video Generation</a></h4>Chaoyang Zhang, <strong>Shaohao Rui</strong><sup title="* Core Contributor | † Project Leader">*†</sup>, Xiaofeng Mao, Yuanxun Xu, Haoyuan Xia, Xiaohong Liu, Qinghe Du, Weijie Ma<em>arXiv · <time datetime="2026-11-22" title="First submitted to arXiv" style="display:inline;width:auto;color:inherit;font-size:inherit">22 Nov 2026</time></em><div><small><strong>Core Contributor | Project Leader</strong></small></div><div class="paper-links"><div><a href="https://arxiv.org/abs/2611.29693">Paper</a> / <a href="https://huggingface.co/datasets/shaohao011/handivid">Dataset</a> / <button class="cite">BibTeX</button><template>{% raw %}@article{zhang2026vid,
   title={{HandiVid}: A High-Quality Dataset for Hand-Driven Interactive Video Generation},
   author={Zhang, Chaoyang and Rui, Shaohao and Mao, Xiaofeng and Xu, Yuanxun and Xia, Haoyuan and Liu, Xiaohong and Du, Qinghe and Ma, Weijie},
   journal={arXiv preprint arXiv:2611.29693},
   year={2026}
-}{% endraw %}</template></div></article>
+}{% endraw %}</template></div><div class="paper-metrics"><a class="hf-download-stat" href="https://huggingface.co/datasets/shaohao011/handivid" title="All-time Hugging Face dataset downloads" data-dataset-id="shaohao011/handivid"><span class="hf-download-count">821</span> HF dataset downloads</a></div></div></div></article>
 <article id="one"><figure><div class="preview-media"><video muted playsinline autoplay loop preload="metadata" src="assets/previews/one.mp4?v=extended" aria-label="LynnReal-Omni 1.0: Native multi-modal Video Generation for Agentic Visual Workflows"></video><button class="preview-toggle" aria-label="Pause preview">Ⅱ</button></div><figcaption class="preview-scenes" aria-label="Preview scenes"><button type="button" data-preview-src="assets/previews/one.mp4?v=extended" data-preview-label="LynnReal-Omni 1.0: Native multi-modal Video Generation for Agentic Visual Workflows" aria-pressed="true">Coffee</button><button type="button" data-preview-src="assets/previews/omni1-underwater.mp4" data-preview-label="Underwater preview" aria-pressed="false">Underwater</button><button type="button" data-preview-src="assets/previews/omni1-city.mp4" data-preview-label="Night rider preview" aria-pressed="false">Night rider</button></figcaption></figure>
 <div><h4><a href="https://arxiv.org/abs/2609.15863">LynnReal-Omni 1.0: Native multi-modal Video Generation for Agentic Visual Workflows</a></h4>Xiaofeng Mao, Peijia Lin, <strong>Shaohao Rui</strong><sup title="* Core Contributor | † Project Leader">*†</sup>, Yibo Zhang, Haibin Wan, Weijie Ma<em>arXiv · <time datetime="2026-09-14" title="First submitted to arXiv" style="display:inline;width:auto;color:inherit;font-size:inherit">14 Sep 2026</time></em><div><small><strong>Core Contributor | Project Leader</strong></small></div><div class="paper-links"><div><a href="https://arxiv.org/abs/2609.15863">Paper</a> / <a href="https://github.com/LynnReal-AI/LynnReal-Omni">Code</a> / <button class="cite">BibTeX</button><template>{% raw %}@article{mao2026one,
   title={{LynnReal-Omni}: Native multi-modal Video Generation for Agentic Visual Workflows},
@@ -275,12 +275,22 @@ Research Intern, Shanghai AI Laboratory · Sep 2023 – Nov 2025</p></section>
     })
   }
 
-  document.querySelectorAll('.hf-download-stat').forEach(stat => {
+  document.querySelectorAll('[data-model-ids]').forEach(stat => {
     const stats = stat.dataset.modelIds.split(' ').map(async id => {
       const owner = id.split('/')[0]
       return (await models(owner)).get(id)
     })
     show(stat.querySelector('.hf-download-count'), Promise.all(stats).then(total))
+  })
+  document.querySelectorAll('[data-dataset-id]').forEach(stat => {
+    const datasetPath = stat.dataset.datasetId.split('/').map(encodeURIComponent).join('/')
+    const url = hub + 'datasets/' + datasetPath + '?expand%5B%5D=downloadsAllTime'
+    const count = fetch(url, { signal: AbortSignal.timeout(8000) }).then(async response => {
+      if (!response.ok) throw new Error('Statistics unavailable')
+      const dataset = await response.json()
+      return total([dataset.downloadsAllTime])
+    })
+    show(stat.querySelector('.hf-download-count'), count)
   })
 })()
 </script>
