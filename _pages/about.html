@@ -15,8 +15,13 @@ redirect_from: [/about/, /about.html]
 <header><img src="images/profile.jpg" alt="Shaohao Rui"><div>
 <h1>Shaohao Rui</h1>
 <p>I’m a PhD student at <a href="https://en.sjtu.edu.cn/">Shanghai Jiao Tong University</a> and <a href="https://www.sii.edu.cn/">Shanghai Innovation Institute</a>, advised by Prof. <a href="https://scholar.google.com/citations?user=c66GnOEAAAAJ">Xiaosong Wang</a> and Prof. <a href="https://weijiemax.github.io/">Weijie Ma</a>.</p>
-<p>At <a href="https://github.com/LynnReal-AI">LynnReal</a>, I work on video generation and interactive world models. My research also spans LLM/VLM reasoning and 3D reconstruction.</p>
+<p>I am a <strong>Core Contributor and Project Leader</strong> at <a href="https://github.com/LynnReal-AI">LynnReal</a>, where I work on video generation and interactive world models. My research also spans LLM/VLM reasoning and 3D reconstruction.</p>
 <p><a href="mailto:ruishaohao@sjtu.edu.cn">ruishaohao@sjtu.edu.cn</a> / <a href="https://scholar.google.com/citations?user=75EJxB4AAAAJ">Google Scholar</a> / <a href="https://github.com/shaohao011">GitHub</a></p>
+<p><small>
+  <a href="https://github.com/shaohao011?tab=repositories" title="Total stars across public repositories owned by shaohao011">GitHub stars</a> <strong id="github-stars">112</strong>
+  &nbsp;·&nbsp;
+  <a href="https://huggingface.co/shaohao011" title="All-time downloads across public models and datasets under shaohao011">Hugging Face downloads</a> <strong id="hf-downloads">57,438</strong>
+</small></p>
 </div></header>
 <main>
 <section class="news" id="news"><h2>News</h2>
@@ -136,4 +141,38 @@ Research Intern, Shanghai AI Laboratory · Sep 2023 – Nov 2025</p></section>
 <p><strong>Conference Reviewer</strong> · CVPR, ICML, ICLR, NeurIPS, ICCV, ACM MM</p>
 <p><strong>Journal Reviewer</strong> · TPAMI</p></section></main>
 <dialog><strong>BibTeX</strong><pre></pre><button id="copy">Copy</button> / <button id="close">Close</button></dialog>
-<script src="assets/home.js"></script></body></html>
+<script src="assets/home.js"></script>
+<script>
+(() => {
+  const number = new Intl.NumberFormat('en-US')
+  async function total(url, key) {
+    let count = 0
+    while (url) {
+      const response = await fetch(url, { signal: AbortSignal.timeout(8000) })
+      if (!response.ok) throw new Error('Statistics unavailable')
+      const entries = await response.json()
+      for (const entry of entries) {
+        if (!Number.isFinite(entry[key])) throw new Error('Missing statistic')
+        count += entry[key]
+      }
+      url = response.headers.get('link')?.match(/<([^>]+)>;\s*rel="next"/)?.[1]
+    }
+    return count
+  }
+
+  function show(id, countPromise) {
+    countPromise.then(count => {
+      document.getElementById(id).textContent = number.format(count)
+    }).catch(() => {
+      // Keep the last verified count if either service is unavailable.
+    })
+  }
+
+  show('github-stars', total('https://api.github.com/users/shaohao011/repos?type=owner&per_page=100', 'stargazers_count'))
+  const hub = 'https://huggingface.co/api/'
+  const query = '?author=shaohao011&expand%5B%5D=downloadsAllTime'
+  const hfDownloads = Promise.all(['models', 'datasets'].map(type => total(hub + type + query, 'downloadsAllTime')))
+  show('hf-downloads', hfDownloads.then(([models, datasets]) => models + datasets))
+})()
+</script>
+</body></html>
