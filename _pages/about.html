@@ -22,6 +22,7 @@ redirect_from: [/about/, /about.html]
   &nbsp;·&nbsp;
   <a href="https://huggingface.co/shaohao011" title="All-time downloads across public models and datasets under shaohao011">Hugging Face downloads</a> <strong id="hf-downloads">57,438</strong>
 </small></p>
+<p><img src="https://komarev.com/ghpvc/?username=shaohao011-academic-homepage&amp;label=Homepage+views&amp;color=176abe" alt="Homepage views" height="20" referrerpolicy="no-referrer" style="width:auto;float:none;margin:0;vertical-align:middle"></p>
 </div></header>
 <main>
 <section class="news" id="news"><h2>News</h2>
@@ -29,10 +30,10 @@ redirect_from: [/about/, /about.html]
 <div><time>Nov 2026</time><span>We introduced <a href="#hand">LynnReal-Hand</a> and <a href="#vid">HandiVid</a> for hand-driven video generation.</span></div>
 <div><time>Nov 2026</time><span>Our <a href="#survey">survey on diffusion acceleration</a> is available on arXiv.</span></div>
 <div><time>Sep 2026</time><span>We released <a href="#one">LynnReal-Omni 1.0</a> for multimodal video generation.</span></div>
-<details><summary>Earlier news</summary><div><time>2026-07</time><span>One paper accepted by NPJ Digital Medicine (IF=18.0).</span></div><div><time>2026-07</time><span>One paper accepted by Medical Image Analysis (IF=14.0).</span></div><div><time>2026-07</time><span>One paper accepted by ACM MM 2026.</span></div><div><time>2026-06</time><span>One paper accepted by ECCV 2026.</span></div><div><time>2026-06</time><span>Open-sourced BiWM, the first bidirectional autoregressive training framework in the field.</span></div><div><time>2026-05</time><span>Two papers accepted by ICML 2026.</span></div><div><time>2026-02</time><span>One paper accepted by CVPR 2026.</span></div><div><time>2026-01</time><span>One paper accepted by ICASSP 2026 as Oral.</span></div><div><time>2025-12</time><span>One paper accepted by TMI (IF=12.4).</span></div><div><time>2025-12</time><span>Started internship at Shanda AI Tokyo Research Institute.</span></div><div><time>2025-02</time><span>Two papers accepted by MICCAI 2025.</span></div><div><time>2025-02</time><span>One paper accepted by CVPR 2025 as Highlight.</span></div><div><time>2024-09</time><span>Started joint Ph.D. program at Shanghai Innovation Institute.</span></div><div><time>2023-09</time><span>Started internship at Shanghai AI Laboratory.</span></div></details></section>
+<details><summary>Earlier news</summary><div><time>2026-07</time><span><a href="#mace-mais">MACE-MAIS</a> was published in npj Digital Medicine.</span></div><div><time>2026-07</time><span>One paper accepted by Medical Image Analysis (IF=14.0).</span></div><div><time>2026-07</time><span><a href="#med">Med-OR</a> was accepted to ACM MM 2026.</span></div><div><time>2026-06</time><span>One paper accepted by ECCV 2026.</span></div><div><time>2026-06</time><span>Open-sourced BiWM, the first bidirectional autoregressive training framework in the field.</span></div><div><time>2026-05</time><span>Two papers accepted by ICML 2026.</span></div><div><time>2026-02</time><span>One paper accepted by CVPR 2026.</span></div><div><time>2026-01</time><span>One paper accepted by ICASSP 2026 as Oral.</span></div><div><time>2025-12</time><span>One paper accepted by TMI (IF=12.4).</span></div><div><time>2025-12</time><span>Started internship at Shanda AI Tokyo Research Institute.</span></div><div><time>2025-02</time><span>Two papers accepted by MICCAI 2025.</span></div><div><time>2025-02</time><span>One paper accepted by CVPR 2025 as Highlight.</span></div><div><time>2024-09</time><span>Started joint Ph.D. program at Shanghai Innovation Institute.</span></div><div><time>2023-09</time><span>Started internship at Shanghai AI Laboratory.</span></div></details></section>
 <section id="papers"><h2>Selected Papers</h2>
 <small>* Equal contribution</small> · <button id="motion">Pause previews</button>
-<div class="filters"><button aria-pressed="true">All 12</button><button aria-pressed="false">Video & World Models · 6</button><button aria-pressed="false">Diffusion Acceleration · 1</button><button aria-pressed="false">Multi-modal Representation Learning · 2</button><button aria-pressed="false">LLM/VLM · 3</button></div><div class="group"><h3>Video & World Models</h3>
+<div class="filters"><button aria-pressed="true">All 13</button><button aria-pressed="false">Video & World Models · 6</button><button aria-pressed="false">Diffusion Acceleration · 1</button><button aria-pressed="false">Multi-modal Representation Learning · 2</button><button aria-pressed="false">LLM/VLM · 4</button></div><div class="group"><h3>Video & World Models</h3>
 <article id="two"><figure><video muted playsinline autoplay loop preload="metadata" src="assets/previews/omni2-whitebox-rgb.mp4?v=extended" aria-label="LynnReal-Omni 2.0 RGB output with synchronized whitebox input at top left"></video><button aria-label="Pause preview">Ⅱ</button></figure>
 <div><h4><a href="https://arxiv.org/abs/2612.11071">LynnReal-Omni 2.0: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction</a></h4>Xiaofeng Mao, Peijia Lin, <strong>Shaohao Rui</strong>, Yibo Zhang, Ruiyu Yan, Weijie Ma<em>arXiv 2026</em><a href="https://arxiv.org/abs/2612.11071">Paper</a> / <a href="https://github.com/LynnReal-AI/LynnReal/tree/main/lynnreal-omni">Code</a> / <button class="cite">BibTeX</button><template>@article{mao2026two,
   title={{LynnReal-Omni 2.0}: Scaling Agentic Multimodal Video Models with a Director LLM for 1080p Film Production and World Interaction},
@@ -102,21 +103,34 @@ redirect_from: [/about/, /about.html]
 }</template></div></article>
 </div>
 <div class="group"><h3>LLM/VLM</h3>
-<article id="med"><figure><img loading="lazy" src="images/medcco_overview.png" alt="MedCCO: Improving Medical Reasoning with Curriculum-Aware Reinforcement Learning"></figure>
-<div><h4><a href="https://arxiv.org/abs/2505.19213">MedCCO: Improving Medical Reasoning with Curriculum-Aware Reinforcement Learning</a></h4><strong>Shaohao Rui</strong>, Kaitao Chen, Weijie Ma, Xiaosong Wang<em>ACM MM 2026</em><a href="https://arxiv.org/abs/2505.19213">Paper</a> / <a href="https://github.com/shaohao011/MedCCO">Code</a> / <button class="cite">BibTeX</button><template>@article{rui2025improving,
-  title={Improving medical reasoning with curriculum-aware reinforcement learning},
+<article id="med"><figure><img loading="lazy" src="images/medcco_overview.png" alt="Med-OR curriculum reinforcement learning framework"></figure>
+<div><h4><a href="https://doi.org/10.1145/3767308.3835993">Med-OR: Curriculum Reinforcement Learning for Open-Ended Medical Visual Reasoning</a></h4><strong>Shaohao Rui</strong>, Kaitao Chen, Weijie Ma, Xiaosong Wang<em>ACM MM 2026</em><a href="https://doi.org/10.1145/3767308.3835993">Paper</a> / <a href="https://github.com/shaohao011/Med-OR">Code</a> / <button class="cite">BibTeX</button><template>@inproceedings{rui2026medor,
+  title={{Med-OR}: Curriculum Reinforcement Learning for Open-Ended Medical Visual Reasoning},
   author={Rui, Shaohao and Chen, Kaitao and Ma, Weijie and Wang, Xiaosong},
-  journal={arXiv preprint arXiv:2505.19213},
-  year={2025}
+  booktitle={Proceedings of the 34th ACM International Conference on Multimedia},
+  pages={8499--8508},
+  year={2026},
+  doi={10.1145/3767308.3835993}
 }</template></div></article>
-<article id="ada"><figure><img loading="lazy" src="images/adathinkmed.png" alt="AdaThink-Med: Medical Adaptive Thinking with Uncertainty-Guided Length Calibration"></figure>
-<div><h4><a href="https://arxiv.org/abs/2509.24560">AdaThink-Med: Medical Adaptive Thinking with Uncertainty-Guided Length Calibration</a></h4><strong>Shaohao Rui</strong>, Kaitao Chen, Weijie Ma, Xiaosong Wang<em>ICML 2026</em><a href="https://arxiv.org/abs/2509.24560">Paper</a> / <a href="https://github.com/shaohao011/AdaThinkMed">Code</a> / <button class="cite">BibTeX</button><template>@article{rui2025adathink,
-  title={{AdaThink-Med}: Medical Adaptive Thinking with Uncertainty-Guided Length Calibration},
+<article id="ada"><figure><img loading="lazy" src="images/adathinkmed.png" alt="AdaThink-Med: Optimizing Inference-Time Compute for Medical Reasoning via Uncertainty Quantification"></figure>
+<div><h4><a href="https://arxiv.org/abs/2509.24560">AdaThink-Med: Optimizing Inference-Time Compute for Medical Reasoning via Uncertainty Quantification</a></h4><strong>Shaohao Rui</strong>, Kaitao Chen, Weijie Ma, Xiaosong Wang<em>ICML 2026</em><a href="https://arxiv.org/abs/2509.24560">arXiv</a> / <a href="https://proceedings.mlr.press/v306/rui26a.html">Proceedings</a> / <a href="https://github.com/shaohao011/AdaThinkMed">Code</a> / <button class="cite">BibTeX</button><template>@article{rui2025adathink,
+  title={{AdaThink-Med}: Optimizing Inference-Time Compute for Medical Reasoning via Uncertainty Quantification},
   author={Rui, Shaohao and Chen, Kaitao and Ma, Weijie and Wang, Xiaosong},
   journal={arXiv preprint arXiv:2509.24560},
   year={2025}
 }</template></div></article>
 
+<article id="mace-mais"><div style="grid-column:1/-1"><h4><a href="https://doi.org/10.1038/s41746-026-03008-3">Predicting major adverse cardiovascular events from incomplete clinical data through interpretable multimodal AI system</a></h4>
+<strong>Shaohao Rui</strong>, Jinyi Xiang, Haoyang Su, Yifan Gao, Xingyu Chen, Tingxuan Yin, Lei Zhao, Xiaosong Wang, Lian-Ming Wu<em>npj Digital Medicine 2026</em><a href="https://doi.org/10.1038/s41746-026-03008-3">Paper</a> / <a href="https://github.com/shaohao011/MACE-MAIS">Code</a> / <button class="cite">BibTeX</button><template>@article{rui2026mace,
+  title={Predicting major adverse cardiovascular events from incomplete clinical data through interpretable multimodal {AI} system},
+  author={Rui, Shaohao and Xiang, Jinyi and Su, Haoyang and Gao, Yifan and Chen, Xingyu and Yin, Tingxuan and Zhao, Lei and Wang, Xiaosong and Wu, Lian-Ming},
+  journal={npj Digital Medicine},
+  volume={9},
+  number={1},
+  pages={934},
+  year={2026},
+  doi={10.1038/s41746-026-03008-3}
+}</template></div></article>
 <article id="card"><figure><img loading="lazy" src="images/cardio_cot.png" alt="CardioCoT: Hierarchical Reasoning for Multimodal Survival Analysis"></figure>
 <div><h4><a href="https://ieeexplore.ieee.org/abstract/document/11461484">CardioCoT: Hierarchical Reasoning for Multimodal Survival Analysis</a></h4><strong>Shaohao Rui</strong>, Haoyang Su, Jinyi Xiang, Lian-Ming Wu, and Xiaosong Wang<em>ICASSP 2026 Oral</em><a href="https://ieeexplore.ieee.org/abstract/document/11461484">Paper</a> / <a href="https://github.com/shaohao011/CardioCoT.git">Code</a> / <button class="cite">BibTeX</button><template>@inproceedings{rui2026cardiocot,
   title={{CardioCoT}: Multimodal Prediction of Mace Recurrence Risk with Hierarchical Chain-of-Thought Reasoning},
