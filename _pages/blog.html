@@ -1,0 +1,11 @@
+---
+layout: blog
+title: Blog
+permalink: /blog/
+---
+<header class="blog-heading"><span class="eyebrow">SHAOHAO RUI / NOTES</span><h1>Blog</h1><p>Research ideas, questions, and directions.</p></header>
+<div class="post-list">
+    {% for post in site.posts %}
+    <article class="post-card"><time>{{ post.date | date: "%B %-d, %Y" }}</time><h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2><p>{{ post.excerpt | strip_html | truncate: 180 }}</p><a class="read-more" href="{{ post.url | relative_url }}">Read article →</a></article>
+    {% endfor %}
+    </div>
